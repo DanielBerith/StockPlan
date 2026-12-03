@@ -1,0 +1,30 @@
+# Dependencies
+node_modules/
+
+# Build output
+dist/
+
+# Test coverage and tool caches
+coverage/
+.vitest/
+.cache/
+*.tsbuildinfo
+
+# SQLite databases created when the API runs
+*.db
+*.db-journal
+*.db-shm
+*.db-wal
+
+# Logs and local environment files
+logs/
+*.log
+npm-debug.log*
+.env
+.env.*
+
+# Editor and operating system files
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
